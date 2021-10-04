@@ -10,7 +10,7 @@
 
 5.3
 
-1. Munurinn er sá að í batteríi er kraftur búinn til í gegnum efna breytingu, og í rafþétti krafturinn er geimdur í rafmagns electrical field.
+1. Munurinn er sá að í batteríi er kraftur búinn til í gegnum "chemical reaction", og í rafþétti krafturinn er geimdur í "electrical field".
 2. Það skiptir máli hvernig þú tengir poarized þéttu en ekki nonpolarized.
 3. 
 
