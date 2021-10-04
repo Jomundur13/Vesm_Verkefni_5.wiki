@@ -6,9 +6,16 @@
 5.2
 
 1. 
-2.
+2. 
 
 5.3
 
-1. Munurinn er sá að í batteríi 
-in a battery power is generated through a chemical reaction, and in a capacitor a charge is stored and maintained in an electrical field.
+1. Munurinn er sá að í batteríi er kraftur búinn til í gegnum... , og í rafþétti krafturinn er geimdur í rafmagns 
+chemical reaction, and in a capacitor a charge is stored and maintained in an electrical field.
+2. 
+3. 
+
+5.4
+
+1. 
+2. 
