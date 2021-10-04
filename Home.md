@@ -5,8 +5,8 @@
 
 5.2
 
-1. 
-2. 
+1. í code
+2. í code
 
 5.3
 
@@ -18,3 +18,16 @@
 
 1. 
 2. 
+
+5.5
+
+1.
+2.
+
+5.6
+
+1. Hann vinnur á 3 - 12 voltum.
+2. Hámarkssnúningshraðinn = 11.500 RPM
+3. Lausagangs straumur = 70 mA
+4. Hámarksstraumur = 11.500 RPM
+5. Þvermál öxuls = 2 mm
