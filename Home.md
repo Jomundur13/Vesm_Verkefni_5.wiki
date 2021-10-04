@@ -10,9 +10,8 @@
 
 5.3
 
-1. Munurinn er sá að í batteríi er kraftur búinn til í gegnum... , og í rafþétti krafturinn er geimdur í rafmagns 
-chemical reaction, and in a capacitor a charge is stored and maintained in an electrical field.
-2. 
+1. Munurinn er sá að í batteríi er kraftur búinn til í gegnum efna breytingu, og í rafþétti krafturinn er geimdur í rafmagns electrical field.
+2. Það skiptir máli hvernig þú tengir poarized þéttu en ekki nonpolarized.
 3. 
 
 5.4
